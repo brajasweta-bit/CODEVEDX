@@ -50,4 +50,4 @@ It connects job seekers and employers, allowing users to register, log in, post 
 
 ---
 
-## 📂 Project Structure
+
